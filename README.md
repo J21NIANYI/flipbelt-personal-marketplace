@@ -1,8 +1,16 @@
 # FlipBelt Personal Plugin Marketplace
 
-面向 ChatGPT/Codex 桌面客户端个人空间的独立插件市场。它只安装 **FlipBelt Product Intelligence（个人）** 专家能力；FlipBelt Knowledge MCP 由每位用户在客户端中单独添加并独立完成 OAuth。
+面向 ChatGPT/Codex 桌面客户端个人空间的独立插件市场，包含 **FlipBelt Product Intelligence（个人）** 与 **FlipBelt AI 资产中心（个人）**。两个插件都安装 Skills，各自连接器由使用者单独配置并独立完成授权。
 
-## 安装
+## AI 资产中心安装与连接
+
+添加下方个人市场后，安装 **FlipBelt AI 资产中心（个人）**（`flipbelt-ai-asset-center-personal`），即可使用登记器和孵化器两项引导能力。
+
+当前资产连接器是 Windows 本机的受限 stdio MCP，提供 16 个工具，须在本地客户端独立安装、配置，并由本人完成授权。依赖与操作边界见 [CONNECTORS.md](plugins/flipbelt-ai-asset-center-personal/CONNECTORS.md)。它与 FlipBelt Knowledge App 及产品专家使用的远程 MCP 是不同服务；不要把 Knowledge 地址填作资产连接地址。
+
+此包不内置 MCP、Workspace App 引用、连接器或后端源码。当前没有真实资产 App 或 HTTPS MCP 可供团队云端使用，云端连接与业务验收仍待完成。缺少资产工具时只能整理私有材料，不能声称已保存或登记。两项 Skill 的项目来源、工作树状态及摘要见插件自己的 `SOURCE-PROVENANCE.json`。
+
+## Product Intelligence 安装
 
 1. 打开 ChatGPT 桌面客户端，进入个人空间的 **Codex → 插件**。
 2. 点击 **添加插件市场**。
@@ -32,6 +40,8 @@ codex mcp login flipbelt-kb --oauth-client-registration cimd
 
 > 本节适用于 Grok Build 客户端或 CLI，不适用于 grok.com 网页端 Connector。
 
+Grok 市场继续仅分发 Product Intelligence；AI 资产中心本次仅加入 Codex 市场。
+
 1. 安装并登录 Grok Build。
 2. 在终端执行：
 
@@ -57,15 +67,15 @@ Grok Build 与 Codex 共用同一个专家插件目录和根 MCP 地址，但 MC
 ## 与团队仓的区别
 
 - 团队 Workspace 继续使用 `J21NIANYI/flipbelt-plugin-marketplace`，本仓不会替换或更新它。
-- 本仓不引用团队 Workspace App，也不内置 `.mcp.json`；用户在客户端图形界面单独添加唯一正式地址 `https://wiki.flipbeltchina.com/mcp`。
-- 每位用户保存自己的 OAuth 凭据；插件不会共享账号、令牌或权限。
-- Codex 与 Grok Build 使用并列的市场清单，二者始终指向同一个个人插件目录，不复制第二套专家能力。
+- 本仓不引用团队 Workspace App，也不内置 `.mcp.json`；Product Intelligence 单独连接 `https://wiki.flipbeltchina.com/mcp`，AI 资产中心按其 CONNECTORS.md 配置 Windows 本机 stdio。
+- 每位用户分别完成所需服务的本人授权；插件不会共享账号、令牌或权限。
+- Codex 与 Grok Build 使用并列的市场清单；Product Intelligence 条目指向同一个个人插件目录，不复制第二套专家能力。Codex 另含 AI 资产中心，Grok 条目保持原有单项。
 
 ## 安全边界
 
 - 仓库不包含产品知识正文、员工数据、Token、密钥、部署脚本或生产配置。
-- 插件只允许使用 FlipBelt Knowledge 的三个只读工具。
-- GitHub 仓库公开只代表安装清单可读取，不授予知识访问权限；MCP 仍按钉钉员工目录和 ACL 失败关闭。
+- Product Intelligence 只允许使用 FlipBelt Knowledge 的三个只读工具。AI 资产中心通过独立的 16 工具连接器按本人权限操作；写入须遵守幂等、草稿版本与用户确认规则。
+- GitHub 仓库公开只代表安装清单可读取，不授予业务访问权限；Knowledge 仍按钉钉员工目录和 ACL 失败关闭，资产中心按服务端验证的本人身份与权限执行。
 
 ## 来源基线
 

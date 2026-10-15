@@ -1,0 +1,58 @@
+{
+  "adaptations": [
+    "host manifest",
+    "Codex README connector acquisition"
+  ],
+  "canonical_commit": "1722f2d94569fddb4469070f3ede66c72934f402",
+  "canonical_repository": "flipbelt-ai-asset-center",
+  "canonical_version": "0.1.0",
+  "canonical_worktree_dirty": true,
+  "copied_files": {
+    "skills/flipbelt-ai-asset-registrar/SKILL.md": "b47d13d73e2a02c7ba27063bada05462dd46f449b5b8dc7d46410b3dcc400000",
+    "skills/flipbelt-ai-asset-registrar/references/CONNECTOR.md": "4fae93bff9c682c20788aa22f190436645c5008b4f946b44ad59d6e69b2f5090",
+    "skills/flipbelt-ai-asset-registrar/references/PILOT.md": "2990b9479e16d976dc0dfc13377b611c89bca4989480df87d15cd3ad6352f5f2",
+    "skills/flipbelt-ai-workflow-incubator/SKILL.md": "a18f462d8706ca4f30447af66f87d68a1d5c1795149d9f9ceff4f8109935118b",
+    "skills/flipbelt-ai-workflow-incubator/references/CONNECTOR.md": "4fae93bff9c682c20788aa22f190436645c5008b4f946b44ad59d6e69b2f5090",
+    "skills/flipbelt-ai-workflow-incubator/references/PILOT.md": "2990b9479e16d976dc0dfc13377b611c89bca4989480df87d15cd3ad6352f5f2"
+  },
+  "distribution_files": {
+    ".codex-plugin/plugin.json": "54b94f2c74afd1425c34e0aa779a9757e95cf84bfa5d57716b3ea9534be54907",
+    "CONNECTORS.md": "295b9c3385705b1574681882ef24b0f11abb8c49085aaa3c276f4deb60626d77",
+    "README.md": "a071f565b9540ef87a7089c5e77736a1761e4d542f8e3935f87b35b96211cb53",
+    "plugin.json": "d2c75009ad185a8cba01615d2ac2d81bc454c69263736fdaeddb11dadc1cf152",
+    "skills/flipbelt-ai-asset-registrar/SKILL.md": "b47d13d73e2a02c7ba27063bada05462dd46f449b5b8dc7d46410b3dcc400000",
+    "skills/flipbelt-ai-asset-registrar/references/CONNECTOR.md": "4fae93bff9c682c20788aa22f190436645c5008b4f946b44ad59d6e69b2f5090",
+    "skills/flipbelt-ai-asset-registrar/references/PILOT.md": "2990b9479e16d976dc0dfc13377b611c89bca4989480df87d15cd3ad6352f5f2",
+    "skills/flipbelt-ai-workflow-incubator/SKILL.md": "a18f462d8706ca4f30447af66f87d68a1d5c1795149d9f9ceff4f8109935118b",
+    "skills/flipbelt-ai-workflow-incubator/references/CONNECTOR.md": "4fae93bff9c682c20788aa22f190436645c5008b4f946b44ad59d6e69b2f5090",
+    "skills/flipbelt-ai-workflow-incubator/references/PILOT.md": "2990b9479e16d976dc0dfc13377b611c89bca4989480df87d15cd3ad6352f5f2"
+  },
+  "distribution_tree_sha256": "d920d87e5928e0d34cd700420b7c87c0008e11c3405dc8eab793c9fba3190133",
+  "exclusions": [
+    "credentials",
+    "virtual environments",
+    "business data",
+    "raw conversations",
+    "App IDs",
+    "automatic MCP configuration"
+  ],
+  "role": "downstream-distribution",
+  "schema_version": "1.0",
+  "source_files": {
+    ".agents/skills/flipbelt-ai-asset-registrar/SKILL.md": "b47d13d73e2a02c7ba27063bada05462dd46f449b5b8dc7d46410b3dcc400000",
+    ".agents/skills/flipbelt-ai-asset-registrar/references/CONNECTOR.md": "4fae93bff9c682c20788aa22f190436645c5008b4f946b44ad59d6e69b2f5090",
+    ".agents/skills/flipbelt-ai-asset-registrar/references/PILOT.md": "2990b9479e16d976dc0dfc13377b611c89bca4989480df87d15cd3ad6352f5f2",
+    ".agents/skills/flipbelt-ai-workflow-incubator/SKILL.md": "a18f462d8706ca4f30447af66f87d68a1d5c1795149d9f9ceff4f8109935118b",
+    ".agents/skills/flipbelt-ai-workflow-incubator/references/CONNECTOR.md": "4fae93bff9c682c20788aa22f190436645c5008b4f946b44ad59d6e69b2f5090",
+    ".agents/skills/flipbelt-ai-workflow-incubator/references/PILOT.md": "2990b9479e16d976dc0dfc13377b611c89bca4989480df87d15cd3ad6352f5f2",
+    "plugin/CONNECTORS.md": "295b9c3385705b1574681882ef24b0f11abb8c49085aaa3c276f4deb60626d77",
+    "plugin/README.md": "a6f2f8beb368b693a0610cc5d197ef6050c4fbb4d65be9814aeaa1eeba508a2b",
+    "plugin/metadata.json": "200c5a1a4d1a31c943f4b0926c57e39747988a860365ea93c35a14cf10d8fdb0"
+  },
+  "source_tree_sha256": "28f066a00150959552e52bd3981d9b1f47e8fe3781bafdbc9fb593639a27f2ad",
+  "synced_paths": [
+    "skills"
+  ],
+  "target_host": "personal",
+  "target_plugin": "flipbelt-ai-asset-center-personal"
+}

@@ -1,5 +1,12 @@
 # Changelog
 
+## AI Asset Center Personal 0.1.0 - 2026-10-15
+
+- Add a second Codex plugin containing the registrar and workflow incubator Skills.
+- Document the separately installed Windows local 16-tool stdio connector; bundle no MCP configuration, App ID, connector/backend implementation, or credentials.
+- Record source and distribution hashes while preserving Product Intelligence and its single-plugin Grok marketplace.
+- Leave asset cloud connectivity and real business acceptance pending.
+
 ## 1.2.0 - 2026-09-02
 
 - Separate expert capability installation from MCP registration for personal Codex users.
