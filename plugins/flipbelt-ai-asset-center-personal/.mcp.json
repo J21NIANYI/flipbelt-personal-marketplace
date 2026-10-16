@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flipbelt-ai-assets": {
+      "type": "http",
+      "url": "https://jtzhzt.flipbeltchina.com/mcp"
+    }
+  }
+}

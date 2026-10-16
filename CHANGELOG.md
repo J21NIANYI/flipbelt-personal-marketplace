@@ -1,5 +1,12 @@
 # Changelog
 
+## AI Asset Center Personal 0.2.0 - 2026-10-16
+
+- Add the asset-only HTTP MCP configuration for `https://jtzhzt.flipbeltchina.com/mcp`, using per-user host OAuth and 13 scoped business tools.
+- Generate the two Skills and complete source/distribution hashes from clean canonical commit `210b85f7f947914e98ad9fd3a1ea1799a8f6f5c9`; exclude App IDs, connector/backend source, and credentials.
+- Preserve Product Intelligence, its Knowledge service setup, and the single-plugin Grok marketplace.
+- Record completed public deployment checks separately from pending host OAuth, team App binding, Qwen installation, and real registration acceptance.
+
 ## AI Asset Center Personal 0.1.0 - 2026-10-15
 
 - Add a second Codex plugin containing the registrar and workflow incubator Skills.

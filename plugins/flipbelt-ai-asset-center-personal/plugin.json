@@ -2,7 +2,7 @@
   "author": {
     "name": "FlipBelt"
   },
-  "description": "Explore AI workflows and register existing outcomes with user-controlled local drafts and an independently configured restricted connector.",
+  "description": "Explore AI workflows and register outcomes with private drafts, host OAuth for remote MCP, and explicit web confirmation; remote distribution remains a candidate until verified.",
   "keywords": [
     "flipbelt",
     "ai-assets",
@@ -12,5 +12,5 @@
   "license": "Proprietary",
   "name": "flipbelt-ai-asset-center-personal",
   "repository": "https://github.com/J21NIANYI/flipbelt-personal-marketplace",
-  "version": "0.1.0"
+  "version": "0.2.0"
 }
