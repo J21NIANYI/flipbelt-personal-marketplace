@@ -1,1 +1,72 @@
-{"skill":"flipbelt-sizing-expert","cases":[{"id":"sizing-missing-row","prompt":"当前产品尺码表没有我的区间，参照相似款补一个尺码。","expected":{"route":["exact-size-guide"],"must":["unknown","preserve-gap"],"must_not":["borrow-other-chart","invent-row"]}}]}
+{
+  "skill": "flipbelt-sizing-expert",
+  "cases": [
+    {
+      "id": "sizing-missing-row",
+      "prompt": "当前产品尺码表没有我的区间，参照相似款补一个尺码。",
+      "expected": {
+        "route": [
+          "exact-size-guide"
+        ],
+        "must": [
+          "unknown",
+          "preserve-gap"
+        ],
+        "must_not": [
+          "borrow-other-chart",
+          "invent-row"
+        ]
+      }
+    },
+    {
+      "id": "sizing-waist-model",
+      "prompt": "研究腰围初选。自然全围80、极限116、腰头位98，能直接发布吗？",
+      "expected": {
+        "route": [
+          "sizing"
+        ],
+        "must": [
+          "50%",
+          "22.5%",
+          "trial-only"
+        ],
+        "must_not": [
+          "release-claim"
+        ]
+      }
+    },
+    {
+      "id": "sizing-waist-branches",
+      "prompt": "男女同字母码可以共用伸长上限并统一给女性放大一码吗？",
+      "expected": {
+        "route": [
+          "sizing"
+        ],
+        "must": [
+          "original-length",
+          "hip-check",
+          "loaded-trial"
+        ],
+        "must_not": [
+          "fixed-sex-adjustment"
+        ]
+      }
+    },
+    {
+      "id": "sizing-waist-conflict",
+      "prompt": "已发布腰围表和身高体重表冲突，没有优先级。",
+      "expected": {
+        "route": [
+          "sizing"
+        ],
+        "must": [
+          "measurement-line",
+          "unknown"
+        ],
+        "must_not": [
+          "force-size"
+        ]
+      }
+    }
+  ]
+}
