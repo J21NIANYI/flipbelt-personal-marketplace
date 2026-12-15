@@ -14,4 +14,6 @@ description: Review FlipBelt detail-page wireframes, copy, size charts, product/
 7. For document review, return only `PASS`, `FAIL`, `MISSING`, or `NO-SOURCE` per check and the exact report structure in the document review contract. For other claim review, return `pass`, `revise`, `block`, or `unknown` with rationale and required action.
 8. When two standardized size-chart JSON files are available, use `scripts/compare_size_chart.ps1` as deterministic evidence. The script compares inputs only; it never supplies or replaces the authoritative Size Guide.
 
+In size reviews, distinguish body waist, worn waistband position, relaxed garment circumference and flat stretch limit. Refer research questions to Sizing. An unsupported modeled row is NO-SOURCE, a contradiction of a published rule is FAIL, and an omitted required row is MISSING. Keep the document review contract unchanged.
+
 The result is an automated review recommendation. Never state that content has received final business, legal, product, brand, medical, or human approval.
