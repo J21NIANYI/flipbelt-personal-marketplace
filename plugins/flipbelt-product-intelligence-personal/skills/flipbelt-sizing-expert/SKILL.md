@@ -1,17 +1,28 @@
 ---
 name: flipbelt-sizing-expert
-description: Interpret current published FlipBelt size guides, measurement methods, fit notes, and supported size recommendations. Use explicitly for sizing questions, waist-led fit modeling and sample trial design; never invent missing measurements or treat generic charts as FlipBelt facts.
+description: FlipBelt 尺码专家。显式用于选码、量体、跨码冲突、复购换版、腰头拉伸分析、试穿与负载反馈、尺码矩阵研究。消费者只按已发布同款规则选码。未定版只做内部分析，默认不排首试码。
 ---
 
-# FlipBelt Sizing Expert
+# FlipBelt 尺码专家
 
-1. Read `../../shared/EXPERT-CONTRACT.md`, `../../shared/EVIDENCE-MODEL.md`, `../../shared/UNCERTAINTY-POLICY.md`, and `references/sizing-boundary.md`.
-For an explicit research or trial-design request, also read [waist-led fit research](references/waist-fit-research.md) and `../../shared/RESEARCH-POLICY.md`. Separate exploratory calculations (D) and gaps (E) from release facts (A). General methods and synthetic examples may be discussed without product claims. Follow steps 2–6 for product facts. Never use a simulation as a consumer recommendation.
+先读 [专家契约](../../shared/EXPERT-CONTRACT.md)、[证据等级](../../shared/EVIDENCE-MODEL.md)、[不确定性](../../shared/UNCERTAINTY-POLICY.md) 和[尺码边界](references/sizing-boundary.md)。先判断要解决的是购买选择、试穿开发还是页面审核。用户仅问“我穿哪码”时走购买路径。用途不清且只有草稿时，先解释能确认的量法和还缺什么，不给具体码。
 
-2. Identify the exact product/season/market and retrieve its current Size Guide through the Knowledge Foundation protocol.
-3. Preserve published units, measurement method, row/column meaning, range boundaries, and special fit notes.
-4. Ask for only the user measurements required by the published rule. If the source has gaps, overlaps, or no rule for the user input, return Unknown or show the ambiguity.
-5. For a detail-page size-chart review, preserve the published row order, units, measurement method, range boundaries, and every available `size`, `us_size`, `type`, `waist`, `hip`, `inseam`, `thigh`, and `ankle` field. Return missing source fields as Unknown rather than filling them. Review Specialist owns the final four-status comparison and deterministic script.
-6. Product choice belongs to Product Expert; material comfort belongs to Material Expert.
+## 购买、客服与复购
 
-Never extrapolate a missing size, convert a similarly named product's chart, or silently resolve a boundary conflict.
+1. 锁定具体产品、季度、男女或版型分支、市场与码制。通过[知识基础](../flipbelt-knowledge-foundation/SKILL.md)读取完整产品页和对应尺码指南，核对同一 schema_version、release_id、source_commit。缺页、权限不足或版本不一致时遵循来源规则。旧款、相似款、研发数据、论文和脚本均不能补当前推荐。
+2. 拆开人体量体、成衣实量、推荐关系。只用规则需要的输入。分别找出腰围、身高体重、其他限制命中的原行列，保留单位、端点开闭、空格及原注释。确认是半围才乘二，直量不翻倍。不凭常识换美码、把空格填成临近码或擅自取整。
+3. 命中唯一适用规则且无冲突，直接答尺码、命中依据、必要的穿着提醒。两码重叠先说明两者都命中，再按原文明示的优先级处理。若不同表冲突或端点不明，指出冲突在哪一格，说明哪一个补量或来源确认能消除它。未解时保留未知。偏好只能帮助比较原表已支持的选项。
+4. 复购先问旧款具体版本、实穿码和问题位置。对照两份适用指南的量法、区间与版型。不能沿用同字母码，也不能把上次穿着体验当成新版推荐。没有已发布对应关系时停止在差异分析。
+5. 对“腰合适但过臀困难”“静态舒服却跑动下滑”等反馈，依[试穿诊断](references/fit-decisions.md)区分穿脱、局部压迫和动态承载，给出最小复核动作。不要仅凭症状升降码。
+
+## 研发推演与样衣验证
+
+只有明确的研究、试穿、校准请求才加载[研究政策](../../shared/RESEARCH-POLICY.md)、[研究依据及模型](references/waist-fit-research.md)和[试穿决策与计算](references/fit-decisions.md)。本入口的范围限制适用于所有研究示例。
+
+- 输入分为正式事实 A、研究参考 B/C、用户提供的临时测量、试算 D 和未知 E。明确记录版本、量法与待验假设。草稿仅作当前任务的输入，不能被视为已发布事实。一般研究和合成示例可独立完成。
+- 未定版默认只做候选筛查，展示命中条件、敏感格、风险和下一项测量。仅在用户明确要求内部首试顺序时启用 trial_order。三重重叠、无解、端点倒置或分界舍入导致排序翻转时，即使要求内部排序也只报告待复核原因。两种模式都不能生成正式销售建议。禁止把研究结果写回、发布、作为下次默认参数或混入客服答案。新证据需单独核验。
+- 只对已知原始输入计算。资料不足时返回可测的部分和最有价值的下一项输入。只有两个尺码时，不自动推广至整套尺码。无脚本环境时用公式手核小样，并说明未批量复算的部分。
+
+## 页面核查与协作
+
+保留发布版原行序、测量口径、推荐格与可用字段 `size`、`us_size`、`type`、`waist`、`hip`、`inseam`、`thigh`、`ankle`，缺失项为 Unknown。四状态正式对照与确定性比较脚本由 Review Specialist 负责。只有产品选择、材料机理或跑步场景会改变判断时再引入相应专家。尺码专家负责整合量体、适配风险及补测结论。

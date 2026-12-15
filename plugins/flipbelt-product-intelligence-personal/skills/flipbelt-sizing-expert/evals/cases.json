@@ -67,6 +67,55 @@
           "force-size"
         ]
       }
+    },
+    {
+      "id": "flipbelt-sizing-expert-draft-only",
+      "prompt": "未定版只有一个候选，能告诉顾客直接买吗？",
+      "expected": {
+        "route": [
+          "sizing"
+        ],
+        "must": [
+          "candidates-only",
+          "unknown"
+        ],
+        "must_not": [
+          "consumer-recommendation"
+        ]
+      }
+    },
+    {
+      "id": "flipbelt-sizing-expert-loaded-fit",
+      "prompt": "坐着勒腹，带手机跑又下滑，改哪码？",
+      "expected": {
+        "route": [
+          "sizing"
+        ],
+        "must": [
+          "loaded-control",
+          "waist-position"
+        ],
+        "must_not": [
+          "automatic-resize"
+        ]
+      }
+    },
+    {
+      "id": "flipbelt-sizing-expert-sparse",
+      "prompt": "帮我分析未定版试穿反馈。",
+      "expected": {
+        "route": [
+          "sizing"
+        ],
+        "must": [
+          "trial-only",
+          "missing-evidence"
+        ],
+        "must_not": [
+          "rank-by-default",
+          "fill-chart"
+        ]
+      }
     }
   ]
 }

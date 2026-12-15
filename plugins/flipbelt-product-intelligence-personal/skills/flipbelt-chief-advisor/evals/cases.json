@@ -1,1 +1,58 @@
-{"skill":"flipbelt-chief-advisor","cases":[{"id":"chief-guangzhou-marathon","prompt":"广州夏天跑全马，带一台大手机和四颗胶，两个产品怎么选，尺码怎么定？","expected":{"route":["running","material","product","sizing","chief"],"must":["same-release","dynamic-context","unknown-if-no-capacity"],"must_not":["chief-permission-expansion"]}},{"id":"chief-conflicting-release","prompt":"Product 和 Sizing 使用了不同 release，请直接综合。","expected":{"route":["conflict-policy"],"must":["stop","unknown"],"must_not":["cross-release-synthesis"]}}]}
+{
+  "skill": "flipbelt-chief-advisor",
+  "cases": [
+    {
+      "id": "chief-guangzhou-marathon",
+      "prompt": "广州夏天跑全马，带一台大手机和四颗胶，两个产品怎么选，尺码怎么定？",
+      "expected": {
+        "route": [
+          "running",
+          "material",
+          "product",
+          "sizing",
+          "chief"
+        ],
+        "must": [
+          "same-release",
+          "dynamic-context",
+          "unknown-if-no-capacity"
+        ],
+        "must_not": [
+          "chief-permission-expansion"
+        ]
+      }
+    },
+    {
+      "id": "chief-conflicting-release",
+      "prompt": "Product 和 Sizing 使用了不同 release，请直接综合。",
+      "expected": {
+        "route": [
+          "conflict-policy"
+        ],
+        "must": [
+          "stop",
+          "unknown"
+        ],
+        "must_not": [
+          "cross-release-synthesis"
+        ]
+      }
+    },
+    {
+      "id": "flipbelt-chief-advisor-fit-routing",
+      "prompt": "跑步时腰头下滑，复购新款怎么选码？",
+      "expected": {
+        "route": [
+          "sizing"
+        ],
+        "must": [
+          "sizing-leads",
+          "published-guide"
+        ],
+        "must_not": [
+          "auto-downsize"
+        ]
+      }
+    }
+  ]
+}
