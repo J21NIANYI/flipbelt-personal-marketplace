@@ -269,7 +269,7 @@ def main() -> int:
         errors.append("SOURCE-PROVENANCE.json: invalid canonical repository")
     if not isinstance(source_commit, str) or not re.fullmatch(r"[0-9a-f]{40}", source_commit):
         errors.append("SOURCE-PROVENANCE.json: canonical_commit must be a full Git SHA")
-    if provenance.get("canonical_version") != "0.3.0":
+    if provenance.get("canonical_version") != "0.4.0":
         errors.append("SOURCE-PROVENANCE.json: unexpected canonical version")
     if provenance.get("target_plugin") != PLUGIN_NAME:
         errors.append("SOURCE-PROVENANCE.json: target plugin mismatch")

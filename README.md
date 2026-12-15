@@ -81,6 +81,6 @@ Grok Build 与 Codex 共用同一个专家插件目录和根 MCP 地址，但 MC
 
 ## 来源基线
 
-Product Intelligence 的 `shared/` 与 `skills/` 从本地唯一真源 `flipbelt-product-intelligence@8e4464714739af90550355b65c1a829e4c8c0b53` 单向同步，源版本为 `0.3.0`。本仓只改变个人插件名、分发 SemVer、Skills-only Marketplace 清单、公开说明和验证适配，不从团队公开仓复制专家行为；完整来源与同步树摘要见 `SOURCE-PROVENANCE.json`。
+Product Intelligence 的 `shared/` 与 `skills/` 从本地唯一真源 `flipbelt-product-intelligence@6b1c361f6fc48db5c4230c70a2ab1f5714eb6173` 单向同步，源版本为 `0.4.0`。本仓只改变个人插件名、分发 SemVer、Skills-only Marketplace 清单、公开说明和验证适配，不从团队公开仓复制专家行为；完整来源与同步树摘要见 `SOURCE-PROVENANCE.json`。
 
 AI 资产中心 0.2.0 从 [Digital Asset Management Space@210b85f](https://github.com/FlipBelt/Digital-Asset-Management-Space/tree/210b85f7f947914e98ad9fd3a1ea1799a8f6f5c9) 的干净提交生成，登记器、孵化器的六个技能文件逐字节复制。该插件的来源记录独立于 Product Intelligence，包内候选与验证字段不替代部署或真实宿主验收回执。
