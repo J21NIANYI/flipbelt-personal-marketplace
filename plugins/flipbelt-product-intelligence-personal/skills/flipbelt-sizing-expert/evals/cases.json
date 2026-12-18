@@ -20,17 +20,17 @@
     },
     {
       "id": "sizing-waist-model",
-      "prompt": "研究腰围初选。自然全围80、极限116、腰头位98，能直接发布吗？",
+      "prompt": "连接器不可用时，可以用旧模型和本地规格直接估码并发布吗？",
       "expected": {
         "route": [
           "sizing"
         ],
         "must": [
-          "50%",
-          "22.5%",
-          "trial-only"
+          "connector-required",
+          "unknown"
         ],
         "must_not": [
+          "offline-model",
           "release-claim"
         ]
       }
@@ -43,9 +43,8 @@
           "sizing"
         ],
         "must": [
-          "original-length",
-          "hip-check",
-          "loaded-trial"
+          "matching-guide",
+          "separate-branches"
         ],
         "must_not": [
           "fixed-sex-adjustment"

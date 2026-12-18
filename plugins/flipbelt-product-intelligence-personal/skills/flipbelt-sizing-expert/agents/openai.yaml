@@ -1,7 +1,7 @@
 interface:
   display_name: "FlipBelt 尺码专家"
-  short_description: "按正式指南选码，诊断跨码冲突并独立开展受限试穿分析"
-  default_prompt: "请用 $flipbelt-sizing-expert 区分正式选码和内部试穿，核对量体、跨码风险与补测条件。未定版默认只筛查候选。"
+  short_description: "仅按只读知识库当前指南核对选码与试穿"
+  default_prompt: "请用 $flipbelt-sizing-expert 通过只读知识连接器核对本款指南、用途和命中依据，缺少适用资料时列出缺口。"
 dependencies:
   tools:
     - type: "mcp"
