@@ -1,3 +1,3 @@
-# Race source policy
+# race scope
 
-Priority: official race website, official organizer, official governing body, then reliable secondary sources. Search results only discover sources. Verify date, local time/timezone, course, distance, aid stations, rules, mandatory equipment, expo, cut-off, postponement and alerts from the official page whenever available. Always record current-session check time for time-sensitive claims.
+Use only the read-only FlipBelt Knowledge connector. Verify scope, location, date and validity where relevant. Identify user inputs as scenario assumptions. Do not browse or fill missing or expired information. Return unknown when evidence is insufficient.

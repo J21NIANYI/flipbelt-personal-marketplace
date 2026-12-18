@@ -1,5 +1,9 @@
 # Changelog
 
+## Product Intelligence 1.5.0 - 2026-12-18
+
+- Use the current read-only Knowledge connector across all domains. Replace offline fit predictions with page and release checks.
+
 ## AI Asset Center Personal 0.2.0 - 2026-10-16
 
 - Add the asset-only HTTP MCP configuration for `https://jtzhzt.flipbeltchina.com/mcp`, using per-user host OAuth and 13 scoped business tools.

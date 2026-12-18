@@ -1,9 +1,5 @@
-# Sizing boundary
+# 适用范围
 
-Use only the Size Guide tied to the requested product and current release. General anthropometric research may explain measurement concepts when explicitly needed, but cannot supply a missing FlipBelt size row. Retain uncertainty when personal preference, layering, body shape, or inconsistent measurements affect the outcome.
+只使用当前只读知识库连接器返回的匹配页面。核验 schema_version、release_id、source_commit 和文档身份。版本不一致先复查一次，仍有冲突则停止合并。缺失、权限不足或资料只支持研究时不得生成销售推荐。不得回退到网页、记忆、附件、脚本、插件示例或其他款式。
 
-Drafts do not authorize a recommendation. Default to candidate screening without ranking, including single matches. See [decision protocol](fit-decisions.md).
-
-For an explicit study, use [waist-led fit research](waist-fit-research.md) for methods only. Check the published measurement line and rule precedence before interpreting a waist, height/weight or garment table. Preserve conflicting results when precedence is unknown.
-
-For document review, the exact `season + product_name + market` Size Guide is the only reference chart. Preserve published labels, units, row and column meaning, ordering, ranges, fit notes, gender branch, pocket/storage details, and recommendation-grid applicability. A target-only row or field is `NO-SOURCE`; a required reference row or field omitted by the target is `MISSING`; direct conflicts are `FAIL`.
+核稿时以对应指南的完整字段、行列、原注释与适用范围为准。保留无来源、漏项和冲突的区别，正式审查交 Review。

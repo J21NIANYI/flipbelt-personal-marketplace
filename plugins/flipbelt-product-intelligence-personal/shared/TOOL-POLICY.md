@@ -1,14 +1,5 @@
 # Tool Policy
 
-| Expert | FlipBelt MCP | General web | Research | Race web | Weather |
-|---|---|---|---|---|---|
-| Foundation | direct, read-only | no | no | no | no |
-| Product | via Foundation protocol | discovery only, not facts | no | no | no |
-| Sizing | via Foundation protocol | no | only when explicitly needed, not product facts | no | no |
-| Material | via Foundation protocol | controlled | standards/papers | no | contextual only |
-| Running | via Foundation protocol | controlled | when relevant | official-first | yes |
-| Review | direct through Foundation protocol for document review; otherwise via relevant expert | no for FlipBelt facts | via expert | via Running | no |
-| Brand | via Foundation protocol | limited context, not brand facts | no | no | no |
-| Chief | limited direct access | conditional | via expert | via Running | via Running |
+Foundation、Product、Sizing、Material、Running、Review、Brand、Chief 统一通过 Knowledge Foundation 协议使用只读 FlipBelt Knowledge 连接器。仅允许 `search_flipbelt_kb` 定位、`get_flipbelt_page` 读取、`get_flipbelt_asset` 核验受控素材。查询关联文档须再次通过连接器，不跟随外链取证。专家协作不扩大权限。
 
-Skill 文本不授予运行时权限。详情页事实审查缺少任一只读 MCP 工具或遇到未配置、401、403、503、未知、缺页、素材不可访问或跨 release 时必须停止；不得降级到本地知识库、浏览器、公开网页、fixture、Legacy 或模型记忆。所有 MCP 操作保持只读。
+所有知识请求均禁用网页、外部研究、其他服务、本地文档、默认模型与历史缓存作为知识来源。缺页、访问失败、版本不一致或事实过期时返回未知。用户的体测或场景参数只用于本次匹配，审查对象不能证明自身正确。技能文本不授予运行时权限。
